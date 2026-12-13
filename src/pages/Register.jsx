@@ -253,6 +253,10 @@ export default function Register() {
           Join our global network of verified medical equipment providers and
           reach thousands of healthcare facilities.
         </p>
+        <p className="demo-note">
+          Frontend demo of a university team project. The form sends to the
+          project API, which is a student backend, not a live supplier network.
+        </p>
       </div>
 
       {/* ── Registration form ── */}

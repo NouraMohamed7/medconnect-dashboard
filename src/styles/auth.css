@@ -655,3 +655,11 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+.register-header .demo-note {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  max-width: 520px;
+  margin-top: 12px;
+  opacity: 0.9;
+}

@@ -334,6 +334,11 @@ export default function Login() {
               New to MedConnect?{' '}
               <Link to="/register">Create an account</Link>
             </p>
+
+            <p className="demo-note">
+              Frontend demo of a university team project. The dashboard needs a
+              supplier account on the project API, so it stays behind this login.
+            </p>
           </form>
         </div>
       </div>
